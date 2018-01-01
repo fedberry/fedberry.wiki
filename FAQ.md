@@ -18,9 +18,9 @@
 `usermod -aG video USERNAME`
 
 ## Upgrading
-**Q:** How do I upgrade Fedberry to a new release?
+**Q:** How do I upgrade Fedberry to a newer release?
 
-**A:** You can upgrade to newer releases using dnf's system-upgrade plugins. Refer:
+**A:** You can upgrade to newer releases using dnf's system-upgrade plugin. Refer:
 
 [Upgrade Fedberry 25 to 26 Using DNF](https://github.com/fedberry/fedberry/wiki/Upgrade-Fedberry-25-to-26-Using-DNF)
 
