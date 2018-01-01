@@ -1,3 +1,4 @@
-# Welcome to the Feberry Wiki
-![Fedberry Logo](https://pbs.twimg.com/profile_images/897020999513776128/DEgX4ap0_400x400.jpg)
+# Welcome to the Feberry Wiki![Fedberry_logo](https://avatars2.githubusercontent.com/u/16729488?v=3&s=40)
+
+***
 
