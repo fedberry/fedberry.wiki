@@ -16,3 +16,13 @@
 **A:** As compared to raspbian, security on Fedberry is a bit tighter and by default and won't allow access to /dev/vchiq for non-root users. If you want to use omxplayer as a non-root user, you will have to add the desired user to the 'video' group and then reboot.
 
 `usermod -aG video USERNAME`
+
+## Upgrading
+**Q:** How do I upgrade Fedberry to a new release?
+
+**A:** You can upgrade to newer releases using dnf's system-upgrade plugins. Refer:
+
+[Upgrade Fedberry 25 to 26 Using DNF](https://github.com/fedberry/fedberry/wiki/Upgrade-Fedberry-25-to-26-Using-DNF)
+
+[Upgrade Fedberry 26 to 27 Using DNF](https://github.com/fedberry/fedberry/wiki/Upgrade-Fedberry-26-to-27-Using-DNF)
+
