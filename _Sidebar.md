@@ -1,5 +1,5 @@
 ## Fedberry Wiki
-![logo](https://pbs.twimg.com/profile_images/897020999513776128/DEgX4ap0_400x400.jpg)
+![logo](https://github.com/fedberry/fedberry.github.io/blob/master/images/logo-blue-128.png)
 ### [Home](https://github.com/fedberry/fedberry/wiki)
 ### [About](https://github.com/fedberry/fedberry/blob/master/README.md)
 ### [Install Fedberry](https://github.com/fedberry/fedberry/blob/master/INSTALL.md)
