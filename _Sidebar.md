@@ -1,3 +1,5 @@
-1. Test 1
-2. Test 2
-3. Test 3
+### [Home](https://github.com/fedberry/fedberry/wiki)
+### [About](https://github.com/fedberry/fedberry/blob/master/README.md)
+### [Install Fedberry](https://github.com/fedberry/fedberry/blob/master/INSTALL.md)
+### [Release Notes](https://github.com/fedberry/fedberry/blob/master/RELEASE-NOTES.md)
+### [FAQ](https://github.com/fedberry/fedberry/wiki/FAQ)
