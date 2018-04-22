@@ -37,3 +37,6 @@ As root user:
 
 ### Do distro sync
 `dnf distro-sync --setopt=deltarpm=0`
+
+# 7. Post upgrade issues
+- If you get dropped to a maintenance shell when booting, add `fsck.repair=yes` to /boot/cmdline.txt and then reboot.
